@@ -1,0 +1,6 @@
+The foundation of machine learning includes
+Gradients
+Loss function
+Vectorization
+Bias term
+Neural network - neural network is collection of hidden layers which contain smallest unit called neurons which follows formula: y = weight * x + bias mainly.
